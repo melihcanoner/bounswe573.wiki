@@ -1,5 +1,7 @@
 # PostgreSQL Integration
 
+PostgreSQL has integrated as database.
+
 ***
 
 Table 1. Schedule
